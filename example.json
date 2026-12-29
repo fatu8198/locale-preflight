@@ -1,0 +1,5 @@
+[
+  {"id":"garden","lang":"en","status":"published","date":"2025-01-01","path":"articles/garden/en.md"},
+  {"id":"garden","lang":"zh-CN","status":"published","date":"2025-01-01","path":"articles/garden/zh-CN.md"},
+  {"id":"garden","lang":"zh-Hant","status":"published","date":"2025-01-01","path":"articles/garden/zh-Hant.md"}
+]
